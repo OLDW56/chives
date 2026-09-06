@@ -513,7 +513,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "http://v.rbotv.cn",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "梦回",
@@ -523,7 +523,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "http://v.lkuys.cn",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "星辉",
@@ -533,7 +533,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "http://tt.ysdqjs.cn",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "肥猫",
@@ -548,7 +548,7 @@
         "siteApi": "get",
         "version": "201"
       },
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "行动",
@@ -563,7 +563,7 @@
         "siteApi": "get",
         "version": "304"
       },
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "仓鼠",
@@ -578,7 +578,7 @@
         "siteApi": "qiji",
         "version": ""
       },
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "蔬菜",
@@ -593,7 +593,7 @@
         "siteApi": "get",
         "version": "140"
       },
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "黑猫",
@@ -608,7 +608,7 @@
         "siteApi": "get",
         "version": "203"
       },
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "金牌",
@@ -617,7 +617,7 @@
       "api": "csp_Jpys",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Wwys",
@@ -627,7 +627,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "https://www.wwgz.cn",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "鸭梨",
@@ -636,7 +636,7 @@
       "api": "csp_KmeiJu",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Xlys",
@@ -646,7 +646,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "https://xl01.com.de",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Tvyb",
@@ -655,7 +655,7 @@
       "api": "csp_Tvyb",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Qiyou",
@@ -664,7 +664,7 @@
       "api": "csp_Qiyou",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "火火",
@@ -674,7 +674,7 @@
       "searchable": 1,
       "changeable": 1,
       "ext": "https://shdy5.us",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Gz360",
@@ -683,7 +683,7 @@
       "api": "csp_Gz360",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "猎手影视",
@@ -700,7 +700,7 @@
       "api": "csp_AppXY",
       "searchable": 1,
       "changeable": 1,
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
     },
     {
       "key": "csp_Wwys",
@@ -708,15 +708,15 @@
       "type": 3,
       "api": "csp_Wwys",
       "ext": "https://vip.wwgz.cn:5200",
-      "jar": "./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
+      "jar": "./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"
       
     },
 
 
     
     
-    {"key":"csp_Duopan","name":"🖍︎┃蜡笔┃影视","type":3,"api":"csp_Duopan","filterable":1,"ext":{"site_urls":["https://feimao666.fun","http://feimao888.fun","http://feimaoai.site","http://www.labi88.sbs","http://fmao.site","http://fmao.shop","http://xiaocge.fun"],"threadinfo":{"chunksize":512,"threads":16},"url_key":"Duopan2"},"jar":"./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"},
-    {"key":"csp_Netfixtv","name":"💌┃️至臻┃影视","type":3,"api":"csp_Duopan","filterable":1,"ext":{"site_urls":["http://xiaomi666.fun","https://xiaomiai.site","https://mihdr.top","https://www.mihdr.top","http://www.miqk.cc","https://www.zhizhenpan.fun"],"url_key":"Netfixtv2","threadinfo":{"chunksize":512,"threads":16}},"jar":"./lib/feimao0731.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"},
+    {"key":"csp_Duopan","name":"🖍︎┃蜡笔┃影视","type":3,"api":"csp_Duopan","filterable":1,"ext":{"site_urls":["https://feimao666.fun","http://feimao888.fun","http://feimaoai.site","http://www.labi88.sbs","http://fmao.site","http://fmao.shop","http://xiaocge.fun"],"threadinfo":{"chunksize":512,"threads":16},"url_key":"Duopan2"},"jar":"./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"},
+    {"key":"csp_Netfixtv","name":"💌┃️至臻┃影视","type":3,"api":"csp_Duopan","filterable":1,"ext":{"site_urls":["http://xiaomi666.fun","https://xiaomiai.site","https://mihdr.top","https://www.mihdr.top","http://www.miqk.cc","https://www.zhizhenpan.fun"],"url_key":"Netfixtv2","threadinfo":{"chunksize":512,"threads":16}},"jar":"./lib/6b3f3-d6b2d2c3-70cd-47a6-8632-6096809927d4.png"},
     {"key": "cnflix", "name": "🍭CNFLIX┃推荐", "type": 3, "api": "csp_XBPQ", "searchable": 1, "quickSearch": 1, "filterable": 1, "timeout": 60,"jar":"./lib/pg316.jar", "ext": "./lib/cnflix.json" }, 
     {"key":"api_黑木耳🎯","name":"🎯黑木耳┃推荐","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"playerType":2,"ext":"./lib/api黑木耳.json","jar":"./lib/Yoursmile.jar;md5;97796a79a781055669f2d5442439dc5f"},
     {"key":"csp_七新","name":"🐵七新┃影视","type": 3,"api":"csp_XBPQ","searchable": 1,"quickSearch": 1,"filterable": 1,"jar":"./lib/HCCX.jar","ext":"./lib/七新影视.json"},
